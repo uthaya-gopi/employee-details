@@ -1,0 +1,17 @@
+CREATE DATABASE IF NOT EXISTS employee_db;
+USE employee_db;
+
+CREATE TABLE IF NOT EXISTS employees (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  employee_code VARCHAR(100) NOT NULL UNIQUE,
+  department VARCHAR(100),
+  designation VARCHAR(100),
+  project VARCHAR(255),
+  type VARCHAR(50),       
+  status VARCHAR(50),    
+  avatar_url VARCHAR(1000),
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+    
